@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+.claude/
+# original uploads (copies live in public/assets)
+/*.jpeg
